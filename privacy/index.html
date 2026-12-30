@@ -19,9 +19,9 @@
 <body>
 <main>
 <h1>DevLens Privacy Policy</h1>
-<p class="meta">Effective date: November 18, 2026</p>
+<p class="meta">Effective date: December 30, 2026</p>
 
-<p>DevLens is an Android app that inspects installed apps and app files (<code>.apk</code>, <code>.aab</code>, <code>.apks</code>, <code>.xapk</code>) for developers and QA. All analysis runs on your device. DevLens has no backend server, no user accounts, no ads and no analytics.</p>
+<p>DevLens is an Android app that inspects installed apps and app files (<code>.apk</code>, <code>.aab</code>, <code>.apks</code>, <code>.xapk</code>) for developers and QA. All analysis runs on your device. DevLens has no backend server, no user accounts and no ads. It sends usage statistics about DevLens itself to Google Analytics, never about the apps or files you inspect, and you can turn that off in Settings.</p>
 
 <h2>What DevLens reads on your device</h2>
 <ul>
@@ -33,18 +33,29 @@
 <ul>
   <li>Scan results of installed apps, including the SDKs, libraries and requested permissions found, so the list opens quickly next time. Whether a permission is granted is read again each time and is not stored.</li>
   <li>Up to 20 recently opened files: the file name, a SHA-256 fingerprint of the file and its scan results. The file itself is not stored.</li>
-  <li>One setting: whether rules update automatically.</li>
+  <li>Two settings: whether rules update automatically and whether usage data is shared.</li>
 </ul>
 <p>This data stays in the app's private storage. Scan results and recent files are excluded from Android cloud backup and device-to-device transfer. You can delete the scan results of installed apps with <em>Clear Local Cache</em> in Settings; uninstalling DevLens deletes everything.</p>
 
+<h2>Usage data</h2>
+<p>To learn how many people use DevLens and which features they reach, DevLens uses Google Analytics for Firebase, a service of Google. It records:</p>
+<ul>
+  <li>the DevLens screens and tabs you open, and whether a detail screen shows an installed app or a file (not which one);</li>
+  <li>a few actions and results: that the list of installed apps has loaded, opening a file and whether that succeeded or failed, updating the rules, clearing the cache;</li>
+  <li>what the Google Analytics SDK collects by itself: a random app instance ID; when DevLens is first opened, used, updated, uninstalled or has its data cleared, and when Android is updated; where DevLens was installed from; device model, Android version, language and DevLens version; and an approximate location (such as country or city) derived from your IP address.</li>
+</ul>
+<p>It never contains the list of your apps, package names, file names, file fingerprints or any scan result. DevLens does not use the Advertising ID, and the data is not used for ads.</p>
+<p>Sharing usage data is on by default. To turn it off, open <em>Settings → Privacy</em> and switch off <em>Share usage data</em>: DevLens stops sending at once and deletes the app instance ID from the device. Data already sent is not linked to your name or an account, so we cannot find and delete one person's data on request; Google Analytics deletes it after 2 months. Totals that identify no one may be kept longer. Google processes this data as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+
 <h2>Network use</h2>
-<p>DevLens makes one kind of network request: it downloads updated SDK detection rules (a small database file) from a public GitHub repository, <code>raw.githubusercontent.com/nguynduyanh169/devlens-rules</code>. This happens at most once a day on an unmetered network when automatic updates are on, or when you tap <em>Update</em>. The request contains no information about you, your device or your apps. GitHub may log technical data such as your IP address, as described in the GitHub Privacy Statement.</p>
+<p>DevLens uses the network for two things: the usage data described above, and detection rules. It downloads updated SDK detection rules (a small database file) from a public GitHub repository, <code>raw.githubusercontent.com/nguynduyanh169/devlens-rules</code>. This happens at most once a day on an unmetered network when automatic updates are on, or when you tap <em>Update</em>. The rules request contains no information about you, your device or your apps. GitHub may log technical data such as your IP address, as described in the GitHub Privacy Statement.</p>
 <p>Links such as the Android developer documentation open in your browser; DevLens itself sends no request for them.</p>
 
 <h2>What DevLens does not do</h2>
 <ul>
-  <li>It does not collect, transmit, sell or share personal data, the list of your apps, or the SDKs, libraries and permissions of your apps.</li>
-  <li>It contains no advertising, analytics or crash-reporting SDKs.</li>
+  <li>It does not transmit, sell or share the list of your apps, the files you open, or the SDKs, libraries and permissions found in them.</li>
+  <li>It does not sell usage data or use it for advertising.</li>
+  <li>It contains no advertising or crash-reporting SDKs.</li>
   <li>It does not require an account.</li>
 </ul>
 
